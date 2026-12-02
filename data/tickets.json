@@ -1,7 +1,7 @@
 {
  "source": "Airtable",
  "table": "Tickets",
- "fetched_at": "2026-12-02T09:48:53Z",
+ "fetched_at": "2026-12-02T12:26:51Z",
  "rows_in_airtable": 30,
  "rows_shown": 30,
  "rejected": [],
