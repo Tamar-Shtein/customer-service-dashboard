@@ -1,25 +1,13 @@
 {
  "source": "Hebcal API",
- "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-10&end=2027-03-10",
- "fetched_at": "2026-12-10T18:53:43Z",
+ "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-11&end=2027-03-11",
+ "fetched_at": "2026-12-11T20:04:40Z",
  "range": {
-  "start": "2026-12-10",
-  "end": "2027-03-10"
+  "start": "2026-12-11",
+  "end": "2027-03-11"
  },
- "items_received": 9,
+ "items_received": 7,
  "holidays": [
-  {
-   "date": "2026-12-10",
-   "title": "חג הבנות",
-   "kind": "minor",
-   "day_off": false
-  },
-  {
-   "date": "2026-12-10",
-   "title": "חנוכה: ז׳ נרות",
-   "kind": "major",
-   "day_off": false
-  },
   {
    "date": "2026-12-11",
    "title": "חנוכה: ח׳ נרות",
