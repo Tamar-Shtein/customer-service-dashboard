@@ -1,19 +1,13 @@
 {
  "source": "Hebcal API",
- "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-12&end=2027-03-12",
- "fetched_at": "2026-12-12T18:54:03Z",
+ "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-13&end=2027-03-13",
+ "fetched_at": "2026-12-13T18:25:09Z",
  "range": {
-  "start": "2026-12-12",
-  "end": "2027-03-12"
+  "start": "2026-12-13",
+  "end": "2027-03-13"
  },
- "items_received": 6,
+ "items_received": 5,
  "holidays": [
-  {
-   "date": "2026-12-12",
-   "title": "חנוכה: יום ח׳",
-   "kind": "major",
-   "day_off": false
-  },
   {
    "date": "2026-12-31",
    "title": "יום השפה העברית",
