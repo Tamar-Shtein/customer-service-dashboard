@@ -1,10 +1,10 @@
 {
  "source": "Hebcal API",
- "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-14&end=2027-03-14",
- "fetched_at": "2026-12-14T19:59:27Z",
+ "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-15&end=2027-03-15",
+ "fetched_at": "2026-12-15T23:47:15Z",
  "range": {
-  "start": "2026-12-14",
-  "end": "2027-03-14"
+  "start": "2026-12-15",
+  "end": "2027-03-15"
  },
  "items_received": 5,
  "holidays": [
