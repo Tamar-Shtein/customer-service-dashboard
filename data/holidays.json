@@ -1,12 +1,12 @@
 {
  "source": "Hebcal API",
- "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-21&end=2027-03-21",
- "fetched_at": "2026-12-21T11:10:58Z",
+ "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-22&end=2027-03-22",
+ "fetched_at": "2026-12-22T10:45:25Z",
  "range": {
-  "start": "2026-12-21",
-  "end": "2027-03-21"
+  "start": "2026-12-22",
+  "end": "2027-03-22"
  },
- "items_received": 5,
+ "items_received": 6,
  "holidays": [
   {
    "date": "2026-12-31",
@@ -36,6 +36,12 @@
    "date": "2027-02-22",
    "title": "שושן פורים קטן",
    "kind": "minor",
+   "day_off": false
+  },
+  {
+   "date": "2027-03-22",
+   "title": "ערב פורים",
+   "kind": "major",
    "day_off": false
   }
  ],
