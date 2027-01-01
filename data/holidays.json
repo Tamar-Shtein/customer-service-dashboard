@@ -1,19 +1,13 @@
 {
  "source": "Hebcal API",
- "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2026-12-31&end=2027-03-31",
- "fetched_at": "2026-12-31T11:32:31Z",
+ "url": "https://www.hebcal.com/hebcal?v=1&cfg=json&i=on&lg=he&maj=on&min=on&mod=on&start=2027-01-01&end=2027-04-01",
+ "fetched_at": "2027-01-01T11:49:05Z",
  "range": {
-  "start": "2026-12-31",
-  "end": "2027-03-31"
+  "start": "2027-01-01",
+  "end": "2027-04-01"
  },
- "items_received": 8,
+ "items_received": 7,
  "holidays": [
-  {
-   "date": "2026-12-31",
-   "title": "יום השפה העברית",
-   "kind": "modern",
-   "day_off": false
-  },
   {
    "date": "2027-01-23",
    "title": "ט״ו בשבט",
